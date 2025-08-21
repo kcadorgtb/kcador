@@ -1,0 +1,43 @@
+.boot {background-color:#000;
+    max-width: 100%;
+    height: 100%;
+    color:white;
+    
+}
+
+.foot{padding: 45px;
+margin: auto;}
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+margin: 0%;}
+.block4{
+border-radius: 10px;
+padding-left: 45px;
+padding-bottom: 10px;}
+.izo{width:50%}
+h3{color: brown;}
+h1{color: whitesmoke;}
+#capha img{margin: auto;}
+.box >div{background-color: #4c4e52;height: 250px;border-radius: 28px;margin: 5px;width: 25%;float: left;}
+@media (max-width:700px){
+.boot{display: block;}
+}
+.izo{width: 500px;}
+.box{ display: flex;
+    flex-wrap: wrap;
+    gap: 20px;}
+#capha{float: left;}
+#capha img{border-radius: 28px;margin-left: 10px;width: 170px;margin-top: 90px ;margin-right:10px ;}
+.box>.a>div{margin-top:10px ;margin-left: 95px;font-weight: bolder;}
+.box>.a1>div{margin-top:10px ;margin-left: 95px;font-weight: bolder}
+.box>.a2>div{margin-top:10px ;margin-left: 95px;font-weight: bolder}
+.box>.a3>div{margin-top:10px ;margin-left: 95px;font-weight: bolder}
+.box>.a4>div{margin-top:10px ;margin-left: 95px;font-weight: bolder}
+.box>.a5>div{margin-top:10px ;margin-left: 95px;font-weight: bolder}
+.box>.a>img{width:170px;margin-left: 35px;margin-top:20px}
+.box>.a1>img{width:170px;margin-left: 35px;margin-top:20px}
+.box>.a2>img{width:170px;margin-left: 35px;margin-top:20px}
+.box>.a3>img{width:170px;margin-left: 35px;margin-top:20px}
+.box>.a4>img{width:170px;margin-left: 35px;margin-top:20px}
+.box>.a5>img{width:170px;margin-left: 35px;margin-top:20px}
